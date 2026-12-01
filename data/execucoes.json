@@ -1,6 +1,44 @@
 {
  "execucoes": [
   {
+   "em": "2026-12-01T10:38:08.449Z",
+   "data": "2026-12-01",
+   "etapas": [
+    {
+     "etapa": "eia",
+     "status": "parcial",
+     "itens": 8,
+     "detalhe": [
+      "brent: 476 pontos, 0 novos ou revisados, último 2026-11-17 = 92.94",
+      "crackny: 462 pontos, 0 novos ou revisados, último 2026-11-17 = 78.97",
+      "distdesvio: 99 pontos, 1 novos ou revisados, último 2026-11-20 = -8",
+      "crudesvio: FALHOU EIA PET.WCESTUS1.W: HTTP 504 \"\"",
+      "spr: 99 pontos, 1 novos ou revisados, último 2026-11-20 = 273.5",
+      "refinoeua: 99 pontos, 1 novos ou revisados, último 2026-11-20 = 97.5",
+      "demdistdesvio: 99 pontos, 1 novos ou revisados, último 2026-11-20 = -0.6",
+      "henryhub: 474 pontos, 5 novos ou revisados, último 2026-11-24 = 3.3",
+      "prodestilado: 99 pontos, 1 novos ou revisados, último 2026-11-20 = 5219"
+     ]
+    },
+    {
+     "etapa": "bcb",
+     "status": "ok",
+     "itens": 1,
+     "detalhe": [
+      "cambio: 479 pontos, 5 novos, último 2026-11-30 = 5.5501"
+     ]
+    },
+    {
+     "etapa": "busca",
+     "status": "pulado",
+     "itens": 0,
+     "detalhe": [
+      "busca automática desligada para não gerar custo; última há 50 dias. Use o botão Atualizar agora, ou a variável PAINEL_BUSCA=auto para voltar ao semanal"
+     ]
+    }
+   ]
+  },
+  {
    "em": "2026-11-24T05:52:00.296Z",
    "data": "2026-11-24",
    "etapas": [
