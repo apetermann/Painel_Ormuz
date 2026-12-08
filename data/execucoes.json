@@ -1,6 +1,44 @@
 {
  "execucoes": [
   {
+   "em": "2026-12-08T07:31:54.387Z",
+   "data": "2026-12-08",
+   "etapas": [
+    {
+     "etapa": "eia",
+     "status": "ok",
+     "itens": 9,
+     "detalhe": [
+      "brent: 486 pontos, 10 novos ou revisados, último 2026-12-01 = 98.28",
+      "crackny: 471 pontos, 9 novos ou revisados, último 2026-12-01 = 62.33",
+      "distdesvio: 100 pontos, 1 novos ou revisados, último 2026-11-27 = -9.5",
+      "crudesvio: 100 pontos, 2 novos ou revisados, último 2026-11-27 = -1.5",
+      "spr: 100 pontos, 1 novos ou revisados, último 2026-11-27 = 270.5",
+      "refinoeua: 100 pontos, 1 novos ou revisados, último 2026-11-27 = 97.8",
+      "demdistdesvio: 100 pontos, 1 novos ou revisados, último 2026-11-27 = 0.3",
+      "henryhub: 478 pontos, 4 novos ou revisados, último 2026-12-01 = 3.14",
+      "prodestilado: 100 pontos, 1 novos ou revisados, último 2026-11-27 = 5527"
+     ]
+    },
+    {
+     "etapa": "bcb",
+     "status": "ok",
+     "itens": 1,
+     "detalhe": [
+      "cambio: 484 pontos, 5 novos, último 2026-12-07 = 5.6706"
+     ]
+    },
+    {
+     "etapa": "busca",
+     "status": "pulado",
+     "itens": 0,
+     "detalhe": [
+      "busca automática desligada para não gerar custo; última há 57 dias. Use o botão Atualizar agora, ou a variável PAINEL_BUSCA=auto para voltar ao semanal"
+     ]
+    }
+   ]
+  },
+  {
    "em": "2026-12-01T10:38:08.449Z",
    "data": "2026-12-01",
    "etapas": [
