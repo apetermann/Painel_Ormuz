@@ -1,6 +1,44 @@
 {
  "execucoes": [
   {
+   "em": "2026-12-22T03:13:24.310Z",
+   "data": "2026-12-22",
+   "etapas": [
+    {
+     "etapa": "eia",
+     "status": "parcial",
+     "itens": 0,
+     "detalhe": [
+      "brent: FALHOU EIA PET.RBRTE.D: HTTP 403 \"\"",
+      "crackny: FALHOU EIA PET.RBRTE.D: HTTP 403 \"\"",
+      "distdesvio: FALHOU EIA PET.WDISTUS1.W: HTTP 403 \"\"",
+      "crudesvio: FALHOU EIA PET.WCESTUS1.W: HTTP 403 \"\"",
+      "spr: FALHOU EIA PET.WCSSTUS1.W: HTTP 403 \"\"",
+      "refinoeua: FALHOU EIA PET.WPULEUS3.W: HTTP 403 \"\"",
+      "demdistdesvio: FALHOU EIA PET.WDIUPUS2.W: HTTP 403 \"\"",
+      "henryhub: FALHOU EIA NG.RNGWHHD.D: HTTP 403 \"\"",
+      "prodestilado: FALHOU EIA PET.WDIRPUS2.W: HTTP 403 \"\""
+     ]
+    },
+    {
+     "etapa": "bcb",
+     "status": "ok",
+     "itens": 1,
+     "detalhe": [
+      "cambio: 494 pontos, 5 novos, último 2026-12-21 = 5.6759"
+     ]
+    },
+    {
+     "etapa": "busca",
+     "status": "pulado",
+     "itens": 0,
+     "detalhe": [
+      "busca automática desligada para não gerar custo; última há 71 dias. Use o botão Atualizar agora, ou a variável PAINEL_BUSCA=auto para voltar ao semanal"
+     ]
+    }
+   ]
+  },
+  {
    "em": "2026-12-15T15:59:03.514Z",
    "data": "2026-12-15",
    "etapas": [
